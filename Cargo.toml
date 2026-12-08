@@ -1,0 +1,19 @@
+[package]
+name = "oxido"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+crossterm = "0.29.0"
+num-complex = "0.4.6"
+ratatui = "0.30.2"
+
+[dev-dependencies]
+approx = "0.7.0"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
